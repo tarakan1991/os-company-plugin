@@ -1,0 +1,12 @@
+{
+  "name": "os-company",
+  "interface": { "displayName": "ОС Компании" },
+  "plugins": [
+    {
+      "name": "os-company",
+      "source": { "source": "local", "path": "./plugins/os-company" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

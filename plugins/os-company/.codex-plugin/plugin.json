@@ -1,0 +1,22 @@
+{
+  "name": "os-company",
+  "version": "0.1.0",
+  "description": "Задачи, проекты, клиенты и документы ОС Компании — от имени человека, с его правами.",
+  "keywords": ["ос компании", "задачи", "проекты", "клиенты"],
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "ОС Компании",
+    "shortDescription": "Задачи, проекты, клиенты и документы агентства",
+    "longDescription": "Сводка человека (задачи по сроку, клиенты, проекты), поиск по всему, что ему видно, и чтение задач, документов и карточек клиентов. Вход — «Войти» (OAuth), права — его.",
+    "developerName": "ОС Компании",
+    "category": "Productivity",
+    "websiteURL": "https://pro.stmd.pro",
+    "defaultPrompt": [
+      "Что у меня запланировано на эту неделю — по всем проектам?",
+      "Найди клиента и его открытые задачи"
+    ],
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg"
+  }
+}

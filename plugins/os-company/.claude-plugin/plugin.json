@@ -1,0 +1,8 @@
+{
+  "name": "os-company",
+  "description": "Задачи, проекты, клиенты и документы ОС Компании — от имени человека, с его правами. Вход — «Войти» (OAuth), без токенов.",
+  "author": { "name": "ОС Компании" },
+  "homepage": "https://pro.stmd.pro",
+  "repository": "https://github.com/tarakan1991/os-company-plugin",
+  "keywords": ["ос компании", "задачи", "проекты", "клиенты", "mcp"]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "os-company",
+  "owner": { "name": "ОС Компании" },
+  "metadata": { "description": "Плагин ОС Компании: задачи, проекты, клиенты и документы агентства в ИИ-клиенте" },
+  "plugins": [
+    {
+      "name": "os-company",
+      "source": "./plugins/os-company",
+      "description": "Задачи, проекты, клиенты и документы ОС Компании — от имени человека, с его правами",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "os-company": {
+      "type": "http",
+      "url": "https://pro.stmd.pro/v2/mcp"
+    }
+  }
+}
