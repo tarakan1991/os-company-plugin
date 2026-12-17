@@ -9,7 +9,7 @@
 
 Утилиту `pnw` плагин не ставит и копии её не несёт: при первой нужде навык `pnw-cli` предлагает установщик платформы, а ставит он её только после «да» человека.
 
-Репозиторий закрытый: клиенту нужен доступ к нему на GitHub.
+Репозиторий публичный: доступ к нему на GitHub не нужен.
 
 ## Claude Code
 
@@ -18,7 +18,7 @@
 /plugin install os-company@os-company
 ```
 
-Затем `/mcp` → `plugin:os-company:os-company` → Authenticate. Закрытый репозиторий Claude Code клонирует через git: должен работать `git clone` этого репозитория (например, после `gh auth setup-git`).
+Затем `/mcp` → `plugin:os-company:os-company` → Authenticate.
 
 ## Codex
 
